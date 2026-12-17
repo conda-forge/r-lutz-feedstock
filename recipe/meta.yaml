@@ -3,7 +3,7 @@
 
 package:
   name: r-lutz
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 879061bbcf6c3e40eb10427cc9340de181c4f9778612b54cc44b152cfe0de4a6
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
